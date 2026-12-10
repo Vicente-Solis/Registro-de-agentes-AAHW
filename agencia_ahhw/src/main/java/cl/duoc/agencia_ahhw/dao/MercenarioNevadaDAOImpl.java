@@ -98,7 +98,7 @@ public class MercenarioNevadaDAOImpl implements MercenarioNevadaDAO
                 ps.setInt(4, atp.getNivelPeligro());
                 ps.setNull(5, Types.VARCHAR);
                 ps.setNull(6, Types.INTEGER);
-                ps.setInt(7, atp.getNivelPeligro());
+                ps.setInt(7, atp.getNivelImplante());
                 ps.setBoolean(8, atp.isImplanteActivo());
             }
 
