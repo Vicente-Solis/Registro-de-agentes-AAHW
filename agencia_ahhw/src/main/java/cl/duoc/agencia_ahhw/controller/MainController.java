@@ -1,6 +1,7 @@
 package cl.duoc.agencia_ahhw.controller;
 
 import cl.duoc.agencia_ahhw.dao.MercenarioNevadaDAO;
+import cl.duoc.agencia_ahhw.dao.MercenarioNevadaDAOImpl;
 import cl.duoc.agencia_ahhw.dao.PersistenciaException;
 import cl.duoc.agencia_ahhw.model.AgenteTactico;
 import cl.duoc.agencia_ahhw.model.MercenarioNevada;
@@ -21,12 +22,7 @@ import java.util.Locale;
 
 public class MainController {
 
-    // =====================================================================
-    // Asigna aquí tu implementación de MercenarioNevadaDAO cuando exista
-    // (por ejemplo: = new MercenarioNevadaDAOImpl();).
-    // Mientras sea null, la ventana abre y muestra un aviso en vez de fallar.
-    // =====================================================================
-    private final MercenarioNevadaDAO dao = null;
+    private final MercenarioNevadaDAO dao = new MercenarioNevadaDAOImpl();
 
     private static final Locale LOCALE_CL = Locale.forLanguageTag("es-CL");
 
