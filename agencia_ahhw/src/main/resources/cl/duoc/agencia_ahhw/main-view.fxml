@@ -10,12 +10,12 @@
 
 <VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
       fx:controller="cl.duoc.agencia_ahhw.controller.MainController"
-      spacing="12" prefWidth="760" prefHeight="540" style="-fx-font-size: 13px;">
+      spacing="12" prefWidth="760" prefHeight="540" stylesheets="@estilos.css">
     <padding>
         <Insets top="16" right="16" bottom="16" left="16"/>
     </padding>
 
-    <Label text="Agencia A.A.H.W. — Registro de agentes (Nevada)" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+    <Label text="Agencia A.A.H.W. — Registro de agentes (Nevada)" styleClass="titulo"/>
 
     <!-- Tabla -->
     <TableView fx:id="tabla" VBox.vgrow="ALWAYS">

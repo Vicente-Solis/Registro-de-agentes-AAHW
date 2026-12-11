@@ -14,14 +14,14 @@
 
 <VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
       fx:controller="cl.duoc.agencia_ahhw.controller.FormMercenarioController"
-      spacing="10" prefWidth="360" style="-fx-font-size: 13px;">
+      spacing="10" prefWidth="360" stylesheets="@estilos.css">
     <padding>
         <Insets top="16" right="16" bottom="16" left="16"/>
     </padding>
 
-    <Label fx:id="lblTitulo" text="Nuevo mercenario" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+    <Label fx:id="lblTitulo" text="Nuevo mercenario" styleClass="titulo"/>
 
-    <Label text="Datos del mercenario" style="-fx-font-weight: bold;"/>
+    <Label text="Datos del mercenario" styleClass="subtitulo"/>
     <GridPane hgap="10" vgap="8">
         <columnConstraints>
             <ColumnConstraints minWidth="135"/>
@@ -41,7 +41,7 @@
     </GridPane>
 
     <Separator/>
-    <Label text="Datos del agente táctico"/>
+    <Label text="Datos del agente táctico" styleClass="subtitulo"/>
     <GridPane hgap="10" vgap="8">
         <columnConstraints>
             <ColumnConstraints minWidth="135"/>
@@ -56,7 +56,7 @@
     </GridPane>
 
     <Separator/>
-    <Label text="Datos de la unidad ATP"/>
+    <Label text="Datos de la unidad ATP" styleClass="subtitulo"/>
     <GridPane hgap="10" vgap="8">
         <columnConstraints>
             <ColumnConstraints minWidth="135"/>
@@ -77,5 +77,5 @@
 
     <!-- Mensajes de validación -->
     <Label fx:id="lblError" maxWidth="Infinity" wrapText="true"
-           style="-fx-text-fill: #8a1f1f;"/>
+           style="-fx-text-fill: #ff6b5e;"/>
 </VBox>
