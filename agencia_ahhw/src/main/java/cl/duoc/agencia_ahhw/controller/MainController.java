@@ -156,15 +156,15 @@ public class MainController {
     }
 
     private void mostrarExito(String mensaje) {
-        mostrarMensaje(mensaje, "#eef5ec", "#a9cfa1", "#1e4620");
+        mostrarMensaje(mensaje, "#16281a", "#2f6b3a", "#8fdc9c");
     }
 
     private void mostrarInfo(String mensaje) {
-        mostrarMensaje(mensaje, "#eef3f8", "#a8c1d9", "#1f3a56");
+        mostrarMensaje(mensaje, "#16212c", "#2f5373", "#8fc1ea");
     }
 
     private void mostrarError(String mensaje) {
-        mostrarMensaje(mensaje, "#fbeeee", "#e0a3a3", "#8a1f1f");
+        mostrarMensaje(mensaje, "#2c1616", "#7a2f2f", "#ff8a80");
     }
 
     private void mostrarMensaje(String mensaje, String fondo, String borde, String texto) {
@@ -173,4 +173,3 @@ public class MainController {
         lblMensaje.setText(mensaje);
     }
 }
-
